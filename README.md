@@ -72,19 +72,18 @@ A total of 13 visualizations were prepared, including:
 
 The following files are included in this repository:
 
-- **Notebook:** `Devixo_Internship_Jawahir_Hanif.ipynb`
+- **Notebook:** `Supermarket_Sales_EDA.ipynb`
 - **Dataset:** `supermarket_sales - Sheet1.csv`
-- **Report:** `Devixo_Data_Science_Task_01_Report.pdf`
+- **Report:** `Supermarket_Sales_EDA_Report.pdf`
 - **Visualizations:** 13 PNG visualization images
 - **Screenshots:** Project evidence screenshots
 - **README:** Project description and documentation
 
 ## How to Run the Project
-1. Open Google Colab.
-2. Upload the project notebook from the Notebook folder.
-3. Upload the dataset CSV file when required.
-4. Run the notebook cells in order to reproduce the analysis and visualizations.
-
+1. Download `Supermarket_Sales_EDA.ipynb` and `supermarket_sales - Sheet1.csv` from this repository.
+2. Open Google Colab and upload the notebook.
+3. Upload the CSV file when required.
+4. Run all cells in order to reproduce the analysis and visualizations.
 ## Conclusion
 This project demonstrates the use of Python-based Exploratory Data Analysis to examine supermarket sales data, identify meaningful patterns, and develop evidence-based business recommendations.
 
