@@ -51,6 +51,12 @@ A total of 13 visualizations were prepared, including:
 - Transactions by hour
 - Quantity versus total sales scatter plot
 
+## Sample Visualizations
+
+![Sales by product line](<download (4).png>)
+
+![Sales by branch](<download (5).png>)
+
 ## Key Findings
 - Food and Beverages generated the highest total sales among product lines.
 - Branch C recorded the highest total sales.
@@ -60,6 +66,7 @@ A total of 13 visualizations were prepared, including:
 - E-wallet was the most frequently used payment method.
 - Home and Lifestyle had the highest average transaction value.
 - The average customer rating was approximately 6.97.
+- Health and Beauty recorded the lowest total sales among product lines.
 
 ## Business Recommendations
 - Investigate opportunities to improve Health and Beauty sales.
